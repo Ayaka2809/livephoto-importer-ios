@@ -1,0 +1,18 @@
+# Never commit media assets or build artifacts into this standalone iOS importer repo
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.heic
+*.HEIC
+*.jpg
+*.JPG
+*.png
+*.PNG
+*.zip
+*.ZIP
+*.ipa
+*.xcodeproj/
+build/
+Payload/
+.DS_Store
